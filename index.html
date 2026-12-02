@@ -3,17 +3,67 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Page de test</title>
+<title>We Studio — Studio créatif</title>
+<meta name="description" content="We Studio : branding, UI/UX, vidéo et contenu réseaux sociaux.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main class="card">
-    <h1>Ça fonctionne 🎉</h1>
-    <p>Cette page est hébergée gratuitement sur <strong>GitHub Pages</strong>.</p>
-    <p class="meta">Déployée le <span id="date"></span></p>
+
+  <header class="nav">
+    <a href="#top" class="logo">We<span>Studio</span></a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="top" class="hero">
+      <p class="eyebrow">Studio créatif</p>
+      <h1>On donne une identité forte à vos idées.</h1>
+      <p class="lead">We Studio accompagne marques et créateurs sur le branding, le design d'interface, la vidéo et le contenu social.</p>
+      <a href="#contact" class="btn">Discutons de votre projet</a>
+    </section>
+
+    <section id="services" class="services">
+      <h2>Ce qu'on fait</h2>
+      <div class="grid">
+        <article class="card">
+          <span class="icon">●</span>
+          <h3>Branding &amp; identité visuelle</h3>
+          <p>Logo, charte graphique, univers de marque cohérent sur tous vos supports.</p>
+        </article>
+        <article class="card">
+          <span class="icon">▲</span>
+          <h3>UI/UX design</h3>
+          <p>Interfaces web et mobile pensées pour l'usage autant que pour l'esthétique.</p>
+        </article>
+        <article class="card">
+          <span class="icon">■</span>
+          <h3>Vidéo &amp; motion design</h3>
+          <p>Montage et animations qui donnent du rythme à vos messages.</p>
+        </article>
+        <article class="card">
+          <span class="icon">◆</span>
+          <h3>Contenu réseaux sociaux</h3>
+          <p>Visuels pensés pour Instagram, TikTok et au-delà, prêts à publier.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Un projet en tête ?</h2>
+      <p>Écrivez-nous, on revient vers vous rapidement.</p>
+      <a href="mailto:contact@westudio.com" class="btn">contact@westudio.com</a>
+    </section>
   </main>
+
+  <footer>
+    <p>© <span id="year"></span> We Studio</p>
+  </footer>
+
   <script>
-    document.getElementById("date").textContent = new Date().toLocaleDateString("fr-FR");
+    document.getElementById("year").textContent = new Date().getFullYear();
   </script>
 </body>
 </html>

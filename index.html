@@ -5,65 +5,116 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>We Studio — Studio créatif</title>
 <meta name="description" content="We Studio : branding, UI/UX, vidéo et contenu réseaux sociaux.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+  <div class="grain" aria-hidden="true"></div>
+
   <header class="nav">
     <a href="#top" class="logo">We<span>Studio</span></a>
     <nav>
+      <a href="#work">Travaux</a>
       <a href="#services">Services</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
 
   <main>
+
     <section id="top" class="hero">
-      <p class="eyebrow">Studio créatif</p>
-      <h1>On donne une identité forte à vos idées.</h1>
-      <p class="lead">We Studio accompagne marques et créateurs sur le branding, le design d'interface, la vidéo et le contenu social.</p>
-      <a href="#contact" class="btn">Discutons de votre projet</a>
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Branding</span><span>•</span><span>UI/UX</span><span>•</span>
+          <span>Motion</span><span>•</span><span>Social</span><span>•</span>
+          <span>Branding</span><span>•</span><span>UI/UX</span><span>•</span>
+          <span>Motion</span><span>•</span><span>Social</span><span>•</span>
+        </div>
+      </div>
+
+      <h1 class="reveal">
+        <span class="line">On donne une</span>
+        <span class="line"><em>identité forte</em></span>
+        <span class="line">à vos idées.</span>
+      </h1>
+
+      <p class="lead reveal">We Studio accompagne marques et créateurs sur le branding, le design d'interface, la vidéo et le contenu social.</p>
+
+      <a href="#contact" class="btn reveal">
+        <span>Discutons de votre projet</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
     </section>
 
-    <section id="services" class="services">
-      <h2>Ce qu'on fait</h2>
-      <div class="grid">
-        <article class="card">
-          <span class="icon">●</span>
-          <h3>Branding &amp; identité visuelle</h3>
-          <p>Logo, charte graphique, univers de marque cohérent sur tous vos supports.</p>
+    <section id="work" class="work">
+      <p class="eyebrow reveal">Sélection</p>
+      <h2 class="reveal">Travaux récents</h2>
+      <div class="work-grid">
+        <article class="work-card reveal" style="--tint:#7c5cff">
+          <span class="work-num">01</span>
+          <h3>Aurora — Branding</h3>
+          <p>Identité visuelle complète pour une marque de cosmétiques.</p>
         </article>
-        <article class="card">
-          <span class="icon">▲</span>
-          <h3>UI/UX design</h3>
-          <p>Interfaces web et mobile pensées pour l'usage autant que pour l'esthétique.</p>
+        <article class="work-card reveal" style="--tint:#ff5c7c">
+          <span class="work-num">02</span>
+          <h3>Flux — Application mobile</h3>
+          <p>UI/UX pour une app de suivi d'habitudes.</p>
         </article>
-        <article class="card">
-          <span class="icon">■</span>
-          <h3>Vidéo &amp; motion design</h3>
-          <p>Montage et animations qui donnent du rythme à vos messages.</p>
+        <article class="work-card reveal" style="--tint:#5ce0ff">
+          <span class="work-num">03</span>
+          <h3>Nova — Lancement produit</h3>
+          <p>Vidéo de présentation et motion design.</p>
         </article>
-        <article class="card">
-          <span class="icon">◆</span>
-          <h3>Contenu réseaux sociaux</h3>
-          <p>Visuels pensés pour Instagram, TikTok et au-delà, prêts à publier.</p>
+        <article class="work-card reveal" style="--tint:#ffd15c">
+          <span class="work-num">04</span>
+          <h3>Loop — Contenu social</h3>
+          <p>Série de visuels pour Instagram et TikTok.</p>
         </article>
       </div>
     </section>
 
+    <section id="services" class="services">
+      <p class="eyebrow reveal">Expertise</p>
+      <h2 class="reveal">Ce qu'on fait</h2>
+      <ul class="service-list">
+        <li class="service-row reveal">
+          <span class="service-num">01</span>
+          <h3>Branding &amp; identité visuelle</h3>
+          <p>Logo, charte graphique, univers de marque cohérent.</p>
+        </li>
+        <li class="service-row reveal">
+          <span class="service-num">02</span>
+          <h3>UI/UX design</h3>
+          <p>Interfaces web et mobile pensées pour l'usage.</p>
+        </li>
+        <li class="service-row reveal">
+          <span class="service-num">03</span>
+          <h3>Vidéo &amp; motion design</h3>
+          <p>Montage et animations qui donnent du rythme.</p>
+        </li>
+        <li class="service-row reveal">
+          <span class="service-num">04</span>
+          <h3>Contenu réseaux sociaux</h3>
+          <p>Visuels prêts à publier pour Instagram, TikTok et au-delà.</p>
+        </li>
+      </ul>
+    </section>
+
     <section id="contact" class="contact">
-      <h2>Un projet en tête ?</h2>
-      <p>Écrivez-nous, on revient vers vous rapidement.</p>
-      <a href="mailto:contact@westudio.com" class="btn">contact@westudio.com</a>
+      <p class="eyebrow reveal">Contact</p>
+      <h2 class="reveal">Un projet en tête ?<br>Parlons-en.</h2>
+      <a href="mailto:contact@westudio.com" class="contact-link reveal">contact@westudio.com</a>
     </section>
   </main>
 
   <footer>
     <p>© <span id="year"></span> We Studio</p>
+    <p class="muted">Fait avec soin, quelque part sur internet.</p>
   </footer>
 
-  <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-  </script>
+  <script src="script.js"></script>
 </body>
 </html>

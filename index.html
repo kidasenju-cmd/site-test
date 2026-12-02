@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page de test</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Ça fonctionne 🎉</h1>
+    <p>Cette page est hébergée gratuitement sur <strong>GitHub Pages</strong>.</p>
+    <p class="meta">Déployée le <span id="date"></span></p>
+  </main>
+  <script>
+    document.getElementById("date").textContent = new Date().toLocaleDateString("fr-FR");
+  </script>
+</body>
+</html>
